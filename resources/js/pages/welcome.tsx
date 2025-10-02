@@ -13,7 +13,7 @@ export default function TimelinePage({ complaints }: TimelinePageProps) {
       <div className="bg-primary flex h-[30vh] items-end pb-10">
         <div className="container mx-auto space-y-2">
           <h1 className="text-primary-foreground text-3xl font-semibold">LAPOR BADUNG</h1>
-          <p className="text-primary-foreground text-lg">Layanan aduan masyarakat terhadap pemerintahan Kabupaten Badung</p>
+          <p className="text-primary-foreground text-lg">Layanan pengaduan bencana pemerintahan Kabupaten Badung</p>
           <div className="h-2 w-20 bg-white" />
         </div>
       </div>
